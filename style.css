@@ -1,0 +1,245 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#f3f3f3;
+  color:#222;
+}
+
+/* NAVBAR */
+
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  height:80px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:0 8%;
+
+  background:rgba(255,255,255,.92);
+
+  backdrop-filter:blur(10px);
+
+  z-index:1000;
+
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.logo{
+  font-size:32px;
+  font-weight:bold;
+  color:#111;
+}
+
+.menu{
+  display:flex;
+  gap:28px;
+  flex-wrap:wrap;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#222;
+  font-size:17px;
+  transition:.3s;
+}
+
+.menu a:hover{
+  color:#00b894;
+}
+
+/* HERO */
+
+.presentacion{
+  min-height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  padding:120px 20px 40px;
+
+  color:#fff;
+
+  background:
+  linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+  url('https://www.caminosalkantay.com/blog/wp-content/uploads/2025/01/Plaza-de-Armas-Cusco.jpg');
+
+  background-size:cover;
+  background-position:center;
+}
+
+.presentacion h1{
+  font-size:85px;
+  margin-bottom:20px;
+  line-height:1.1;
+}
+
+.presentacion p{
+  max-width:850px;
+  margin:auto;
+  font-size:28px;
+  line-height:1.5;
+}
+
+/* SECCIONES */
+
+.seccion{
+  width:90%;
+  margin:80px auto;
+}
+
+.seccion h2,
+.contacto h2{
+  font-size:45px;
+  text-align:center;
+  margin-bottom:40px;
+  color:#00b894;
+}
+
+/* GRID */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:28px;
+}
+
+.grid.small{
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+}
+
+/* CARD */
+
+.card{
+  background:#fff;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+  transition:transform .4s ease, box-shadow .4s ease;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 18px 35px rgba(0,0,0,.2);
+}
+
+.card img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+}
+
+.card h3{
+  padding:18px 18px 10px;
+  font-size:24px;
+}
+
+.card p{
+  padding:0 18px 15px;
+  color:#555;
+  line-height:1.6;
+}
+
+.precio{
+  display:block;
+  padding:0 18px 16px;
+  font-size:20px;
+  font-weight:bold;
+  color:#00b894;
+}
+
+.btn{
+  display:inline-block;
+
+  margin:0 18px 20px;
+
+  padding:12px 20px;
+
+  background:#00b894;
+
+  color:#fff;
+
+  text-decoration:none;
+
+  border-radius:10px;
+
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#00997a;
+  transform:scale(1.05);
+}
+
+/* CONTACTO */
+
+.contacto{
+  width:90%;
+
+  margin:0 auto 60px;
+
+  background:#fff;
+
+  padding:50px;
+
+  border-radius:20px;
+
+  box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+  text-align:center;
+}
+
+.contacto p{
+  margin:12px 0;
+  font-size:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .navbar{
+    height:auto;
+    padding:20px;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .menu{
+    justify-content:center;
+  }
+
+  .presentacion h1{
+    font-size:48px;
+  }
+
+  .presentacion p{
+    font-size:20px;
+  }
+
+  .seccion h2,
+  .contacto h2{
+    font-size:34px;
+  }
+
+}
